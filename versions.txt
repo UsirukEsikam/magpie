@@ -1,2 +1,2 @@
 magpie=sha256:a30f7faf8a025b693855b60ad2feec150aaa473c6443020a17abc89fb32dec38
-agy=1.6.4
+agy=1.6.5
